@@ -450,7 +450,8 @@ function Refresh()
 	ui.delete:SetEnabled(set ~= nil)
 	ui.panel:SetShown(set ~= nil)
 	for _, k in ipairs({ "lock", "gamepad", "popup", "gcd", "gcdTime" }) do ui[k]:Refresh() end
-	ui.fade:SetEnabled(ns.blizzFade == true)
+	-- only show the fading button when BlizzFade is installed
+	ui.fade:SetShown(ns.blizzFade == true)
 	if not set then return end
 
 	if not ui.name:HasFocus() then ui.name:SetText(set.name) end
