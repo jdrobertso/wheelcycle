@@ -1,0 +1,12 @@
+## Interface: 16001
+## Title: WheelCycle
+## Version: 2.0
+## Author: Jeremy Robertson
+## Notes: Scroll up/down through a list of spells (aspects, stances, anything) on one key pair. Per character. /wc
+## Category: Action Bars
+## SavedVariablesPerCharacter: WheelCycleDB
+## OptionalDeps: BlizzFade
+## AddonCompartmentFunc: WheelCycle_OnAddonCompartmentClick
+
+Core.lua
+Options.lua
