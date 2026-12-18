@@ -6,7 +6,6 @@ you swap between often, without giving each one its own button.
 - Make as many **sets** as you like, per character. Each set has its own up/down keys (Shift + mouse wheel by default).
 - A small bar shows the previous, current and next spell in the set.
 - Sets built from your stance bar stay in sync with the stance you're actually in, even in combat.
-- Works with [BlizzFade](https://github.com/jdrobertso/blizzfade) (optional) so the bars can fade like the rest of your UI.
 
 ## Commands
 
